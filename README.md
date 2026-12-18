@@ -1,5 +1,7 @@
 # Project Complexity Profiler (Excel)
 
+**Current version:** 1.1 (2026-12-17). Each file shows its version, release date and what changed on the ReadMe tab (VERSION section).
+
 Match the project manager to the project. Answer 7 core complexity questions plus 5 to 8 questions written for your type of project; get a recommended project manager level, the top complexity drivers with practical advice, and a reality check on how far similar projects overran.
 
 *Based on the GAPPS CIFTER factors.*
@@ -52,3 +54,5 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 |---|---|---|
 | 1.0 | December 2026 | Rebuilt as the Project Complexity Profiler: CIFTER-based core questions, industry and project-type questions, headline recommendation, top drivers, reference-class reality check. Replaces the earlier Project Profiler. |
 | update | December 2026 | Entry cells are now pale green instead of yellow. |
+
+| 1.1 | 2026-12-17 | Entry cells are pale green instead of yellow. New VERSION section on the ReadMe. |
